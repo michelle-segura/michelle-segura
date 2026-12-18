@@ -1,6 +1,6 @@
 ## Hi, I'm Michelle! 👋
 
-I'm an undergraduate student at the University of Illinois Chicago, pursuing a B.S. in Data Science with a concentration in Health Data Science.
+I'm a senior at the University of Illinois Chicago, pursuing a B.S. in Data Science with a concentration in Health Data Science.
 
 I have a background in healthcare as an MRI Technologist, where I've gained hands-on experience working with clinical information systems, including Epic, Cerner, and PACS. My healthcare experience has sparked my interest in combining healthcare knowledge with data science to support better healthcare insights and decision-making.
 
